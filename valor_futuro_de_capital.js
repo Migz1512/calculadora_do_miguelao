@@ -4,6 +4,8 @@ function calculoQ0(j, q0, n){
     return ((1+j)^n)*q0
 }
 
+let resposta = document.getElementById('resposta')
+
 function principal(){
     let n = Number(document.getElementById(`n`).value)
     let j = Number(document.getElementById(`j`).value)
